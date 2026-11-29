@@ -14,12 +14,12 @@
 
 ## Vibe Island とは
 
-Vibe Island は MacBook のノッチを AI コーディングエージェントのコントロールセンターに変えます。Claude Code、Codex、Gemini CLI、Cursor、OpenCode、Droid、Qoder、Copilot、CodeBuddy、Kiro を一元管理 — 権限を承認し、質問に答え、正確なターミナルセッションに戻る、すべてフローを維持したまま。
+Vibe Island は MacBook のノッチを AI コーディングエージェントのコントロールセンターに変えます。Claude Code、Codex、Cursor、Gemini CLI、Antigravity、OpenCode、Grok Build など 31 の AI コーディングエージェント を一元管理 — 権限を承認し、質問に答え、正確なターミナルセッションに戻る、すべてフローを維持したまま。
 
 - **ゼロ設定** — 初回起動時にすべての対応 CLI のフックを自動設定
 - **精密ジャンプ** — ワンクリックで iTerm2、Ghostty、Warp、Terminal.app、VS Code、Cursor などの正確なタブ・分割ペインに移動
-- **完全ローカル** — Unix ソケット経由の通信、クラウドなし、アカウントなし、テレメトリなし
-- **ネイティブ Swift** — RAM 使用量 50MB 未満、アイドル時 CPU ほぼゼロ、Apple Silicon ネイティブビルド
+- **ローカル優先** — エージェントとノッチはローカルの Unix ソケットで通信。エージェントとの会話とコードは Mac に留まり、アカウント不要
+- **ネイティブ Swift** — RAM 使用量 100MB 未満、アイドル時 CPU ほぼゼロ、Apple シリコンと Intel に対応
 
 ## クイックスタート
 
@@ -36,13 +36,15 @@ brew install --cask vibe-island
 | [`vibe-island`](https://github.com/vibeislandapp/vibe-island) | バグ報告、機能リクエスト、ディスカッション |
 | [`vibe-island-updates`](https://github.com/edwluo/vibe-island-updates) | リリースチャンネル（appcast.xml + DMG） |
 
-## 対応 CLI ツール
+## 対応 AI コーディングエージェント（31）
 
-Claude Code · Codex · Gemini CLI · Cursor Agent · OpenCode · Droid · Qoder · Copilot · CodeBuddy · Kiro
+Claude Code · Codex · ZCode · Gemini CLI · Antigravity · Cursor · Trae · OpenCode · MiMoCode · Droid · Devin · Qoder · QoderWork · Qwen · QwenWork · Grok Build · Kimi Code · Kimi · DeepSeek (CodeWhale) · DeepSeek Harness · Mistral Vibe · Copilot · CodeBuddy · WorkBuddy · Doubao Work (Beta) · Kiro · Hermes · Amp · Pi Agent · Oh My Pi · Gajae Code
 
-## 対応ターミナル & IDE
+Mac App Store 版は Doubao Work に対応していません。
 
-iTerm2 · Ghostty · Warp · Terminal.app · VS Code · Cursor · Alacritty · Kitty · WezTerm · その他
+## 対応ターミナル・IDE・エージェントアプリ
+
+iTerm2 · Ghostty · Warp · Terminal.app · WezTerm · Kitty · Otty · tmux · Zellij · cmux · VS Code · Cursor · Antigravity · Zed · Codex / Claude デスクトップ版 · T3 Code · Orca · Conductor など
 
 ---
 

@@ -14,12 +14,12 @@
 
 ## What is Vibe Island
 
-Vibe Island transforms your MacBook notch into a control center for AI coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Droid, Qoder, Copilot, CodeBuddy, and Kiro — approve permissions, answer questions, and jump back to the exact terminal session, all without leaving flow.
+Vibe Island transforms your MacBook notch into a control center for AI coding agents. Watch 31 AI coding agents, including Claude Code, Codex, Cursor, Gemini CLI, Antigravity, OpenCode, and Grok Build — approve permissions, answer questions, and jump back to the exact terminal session, all without leaving flow.
 
 - **Zero-config** — auto-configures hooks on first launch for every supported CLI
 - **Precise jump** — one click lands on the exact tab and split pane across iTerm2, Ghostty, Warp, Terminal.app, VS Code, Cursor, and more
-- **Fully local** — all communication over Unix sockets, no cloud, no accounts, no telemetry
-- **Native Swift** — under 50 MB RAM, near-zero CPU when idle, built for Apple Silicon
+- **Local first** — agents talk to the notch over local Unix sockets; your agent conversations and code stay on your Mac, no account needed
+- **Native Swift** — under 100 MB RAM, near-zero CPU when idle, Apple silicon and Intel
 
 ## Quick Start
 
@@ -27,7 +27,7 @@ Vibe Island transforms your MacBook notch into a control center for AI coding ag
 brew install --cask vibe-island
 ```
 
-Or download directly from [vibeisland.app](https://vibeisland.app).
+Or download directly from [vibeisland.app](https://vibeisland.app), or get it on the [Mac App Store](https://apps.apple.com/us/app/id6818366218).
 
 ## Repositories
 
@@ -36,13 +36,15 @@ Or download directly from [vibeisland.app](https://vibeisland.app).
 | [`vibe-island`](https://github.com/vibeislandapp/vibe-island) | Bug reports, feature requests, discussions |
 | [`vibe-island-updates`](https://github.com/edwluo/vibe-island-updates) | Release channel (appcast.xml + DMGs) |
 
-## Supported CLI tools
+## Supported AI coding agents (31)
 
-Claude Code · Codex · Gemini CLI · Cursor Agent · OpenCode · Droid · Qoder · Copilot · CodeBuddy · Kiro
+Claude Code · Codex · ZCode · Gemini CLI · Antigravity · Cursor · Trae · OpenCode · MiMoCode · Droid · Devin · Qoder · QoderWork · Qwen · QwenWork · Grok Build · Kimi Code · Kimi · DeepSeek (CodeWhale) · DeepSeek Harness · Mistral Vibe · Copilot · CodeBuddy · WorkBuddy · Doubao Work (Beta) · Kiro · Hermes · Amp · Pi Agent · Oh My Pi · Gajae Code
 
-## Supported terminals & IDEs
+Doubao Work is not available in the Mac App Store edition.
 
-iTerm2 · Ghostty · Warp · Terminal.app · VS Code · Cursor · Alacritty · Kitty · WezTerm · and more
+## Supported terminals, IDEs & agent apps
+
+iTerm2 · Ghostty · Warp · Terminal.app · WezTerm · Kitty · Otty · tmux · Zellij · cmux · VS Code · Cursor · Antigravity · Zed · Codex and Claude desktop apps · T3 Code · Orca · Conductor · and more
 
 ---
 
